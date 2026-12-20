@@ -1,3 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Maven
+target/
+
+# Compiler output
+out/
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
 # Compiled class file
 *.class
 
