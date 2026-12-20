@@ -71,6 +71,6 @@ A practical demonstration of Java's `ThreadPoolExecutor`, focusing on thread poo
 
 #### Source Code
 
-[ThreadPoolExecutorDemo.java](java-concurrency/src/main/java/io/github/leelamahanthalla/concurrency/threadpool/ThreadPoolExecutorDemo.java)
+[ThreadPoolExecutorDemo.java](https://github.com/LeelaMahanthAlla/advanced-java-engineering/blob/main/java-concurrency/src/io/github/leelamahanthalla/concurrency/threadpool/ThreadPoolExecutorDemo.java)
 
 ---
