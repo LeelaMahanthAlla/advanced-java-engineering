@@ -49,14 +49,14 @@ A practical demonstration of Java's `ThreadPoolExecutor`, focusing on thread poo
 #### Experiment Results
 
 | Metric | AbortPolicy | CallerRunsPolicy |
-|---|---|---|
-| Submitted tasks | 20 | 20 |
-| Worker completed | TBD | TBD |
-| Caller completed | TBD | TBD |
-| Overall completed | TBD | TBD |
-| Rejected tasks | TBD | TBD |
-| Largest pool size | TBD | TBD |
-| Execution duration | TBD | TBD |
+|---|-------------|------------------|
+| Submitted tasks | 20          | 20               |
+| Worker completed | 11          | 17               |
+| Caller completed | 0           | 3                |
+| Overall completed | 11          | 20               |
+| Rejected tasks | 9           | 0                |
+| Largest pool size | 6           | 6                |
+| Execution duration | 4043 ms         | 8010 ms          |
 
 #### Key Learnings
 
